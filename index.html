@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Key Finder</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0f172a;color:#e2e8f0;display:grid;place-items:center;min-height:100vh}main{max-width:720px;padding:48px 24px;text-align:center}h1{font-size:3rem;margin:0 0 12px}p{font-size:1.15rem;line-height:1.6;color:#cbd5e1}.card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:24px;margin-top:28px;text-align:left}button{background:#38bdf8;color:#082f49;border:0;border-radius:999px;padding:12px 22px;font-weight:700;cursor:pointer}#tip{color:#fde68a}</style>
+</head>
+<body><main>
+<div style="font-size:4rem">🔑</div><h1>Key Finder</h1>
+<p>Lost your keys? Retrace your steps, check the usual spots, and stay calm — most keys turn up close to where you last used them.</p>
+<div class="card"><h2>Quick places to check</h2><ul><li>Coat and bag pockets</li><li>By the front door</li><li>Kitchen counter and sofa cushions</li><li>Car seats and center console</li></ul>
+<button onclick="showTip()">Give me a tip</button><p id="tip" aria-live="polite"></p></div>
+</main><script>const tips=["Check the last place you remember holding them.","Scan in sections: eye level, then low, then high.","Empty one pocket or bag at a time.","Ask anyone who was with you when you last had them."];let i=0;function showTip(){document.getElementById('tip').textContent=tips[i++%tips.length];}</script>
+</body></html>
